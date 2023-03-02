@@ -1,9 +1,22 @@
-1. Clone repo
+### Table of Contents  
+[1. Clone repo](#clonerepo)  
+[2. Create virtual environment ](#createvirtualenv)  
+[3. Install requirements ](#installrequirements)  
+[4. Run api](#runapi)  
+[5. Run test](#runtest)  
+[6. Create report](#createreport)  
+
+<a name="clonerepo"/>
+
+# 1. Clone repo
 ```
 ** preguntar poner lo pasos de git
 git clone git@github.com:bc-lt-at-fs-03-devops/banking-api.git
 ```
-2. Create virtual environment running python 3.11
+
+<a name="createvirtualenv"/>
+
+# 2. Create virtual environment (python 3.11)
 > 2.1. Windows
 ```
 Install pip
@@ -26,40 +39,52 @@ where python
 
 ```
 # Update package lists
-me@mydevice:~$ sudo apt update
+sudo apt update
 
 # Add the deadsnakes repository
-me@mydevice:~$ sudo add-apt-repository ppa:deadsnakes/ppa
+sudo add-apt-repository ppa:deadsnakes/ppa
 
 # Install Python 3.11
-me@mydevice:~$ sudo apt install python3.11
+sudo apt install python3.11
 
 # Install the venv package for Python 3.11
-me@mydevice:~$ sudo apt install python3.11-venv
+sudo apt install python3.11-venv
 
 # Make a folder for venv virtual environments
-me@mydevice:~$ mkdir ~/.venvs
+mkdir ~/.venvs
 
 # Create a new venv virtual environment with Python 3.11 in it
-me@mydevice:~$ python3.11 -m venv ~/.venvs/my-venv-name
+python3.11 -m venv ~/.venvs/my-venv-name
 
 # Activate the new venv
-me@mydevice:~$ source ~/.venvs/my-venv-name/bin/activate
-(my-venv-name) me@mydevice:~$
+source ~/.venvs/my-venv-name/bin/activate
+(my-venv-name) ~$
 ```
-3. Install requirements
+
+<a name="installrequirements"/>
+
+# 3. Install requirements
 ```
 pip install -r requirements_api.txt
 ```
-4. Run api.py
+
+<a name="runapi"/>
+
+# 4. Run api.py
 ```
 python .\bank_api\api.py
 ```
-5. Run tests and coverage report
+
+<a name="runtest"/>
+
+# 5. Run tests and coverage report
 ```
 coverage run -m pytest
 ```
-6. Create html report
+
+<a name="createreport"/>
+
+# 6. Create html report
 ```
 coverage html
 ```
