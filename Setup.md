@@ -33,26 +33,26 @@
 
 # 2. Create virtual environment (python 3.11)
 > 2.1. Windows
-```
-Install pip
+```powershell
+# Install pip
 py -m pip install --upgrade pip
 py -m pip --version
 
 # Installing virtualenv
 py -m pip install --user virtualenv
 
-## consultar con caleb , crear virtualenv con version especifica
+# Define Python version 3.11
 py -3.11 -m venv c:\path\to\wherever\you\want\it
 
-##  activate virtualenv
+# Activate virtualenv
 .\env\Scripts\activate
 
-## confirm you are in the virtualenv
+## Confirm you are in the virtualenv
 where python
 ```
 > 2.2. Linux 
 
-```
+```bash
 # Update package lists
 sudo apt update
 
