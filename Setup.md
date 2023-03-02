@@ -25,7 +25,27 @@ where python
 > 2.2. Linux 
 
 ```
-fasdfadf
+# Update package lists
+me@mydevice:~$ sudo apt update
+
+# Add the deadsnakes repository
+me@mydevice:~$ sudo add-apt-repository ppa:deadsnakes/ppa
+
+# Install Python 3.11
+me@mydevice:~$ sudo apt install python3.11
+
+# Install the venv package for Python 3.11
+me@mydevice:~$ sudo apt install python3.11-venv
+
+# Make a folder for venv virtual environments
+me@mydevice:~$ mkdir ~/.venvs
+
+# Create a new venv virtual environment with Python 3.11 in it
+me@mydevice:~$ python3.11 -m venv ~/.venvs/my-venv-name
+
+# Activate the new venv
+me@mydevice:~$ source ~/.venvs/my-venv-name/bin/activate
+(my-venv-name) me@mydevice:~$
 ```
 3. Install requirements
 ```
