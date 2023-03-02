@@ -8,11 +8,26 @@
 
 <a name="clonerepo"/>
 
-# 1. Clone repo
-```
-** preguntar poner lo pasos de git
-git clone git@github.com:bc-lt-at-fs-03-devops/banking-api.git
-```
+# Requeriments
+## Windows
+- [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/#install-winget).
+- Python 3.11
+- [Git](https://git-scm.com/download/win)
+- Docker Desktop
+- Postman
+
+## Linux
+- Python 3.11
+- [Git](https://git-scm.com/download/linux)
+- Docker Engine (Docker Desktop optional)
+- Postman
+
+# Steps.
+
+1. **Clone repo**
+   ```
+   git clone git@github.com:bc-lt-at-fs-03-devops/banking-api.git
+   ```
 
 <a name="createvirtualenv"/>
 
