@@ -27,7 +27,7 @@ py -m pip --version
 py -m pip install --user virtualenv
 
 ## consultar con caleb , crear virtualenv con version especifica
-py -m venv env
+py -3.11 -m venv c:\path\to\wherever\you\want\it
 
 ##  activate virtualenv
 .\env\Scripts\activate
