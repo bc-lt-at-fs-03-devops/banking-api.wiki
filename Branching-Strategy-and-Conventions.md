@@ -19,11 +19,11 @@ Short-lived branches are used for specific and time-bound tasks. To ensure consi
 
 * **Prefix** the branch name with a category identifier:
   *  "bug/" for bug fixes
-  *  "feat/" for new features
+  *  "feature/" for new features
   *  "refactor/" for code refactoring.
 
 * Use a **descriptive name** that provides more detail about the specific task being performed. For example:  
-  *  "feat/user-authentication" 
+  *  "feature/user-authentication" 
 
 * Separate words with **hyphens '-'** rather than underscores '_' or spaces ' '. 
 
