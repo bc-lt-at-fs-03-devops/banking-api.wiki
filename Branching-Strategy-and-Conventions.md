@@ -64,7 +64,7 @@ When creating a pull request it's important to provide a clear and concise title
 
 * Link the Pull Request with its corresponding Ticket:  
  1. Create and save Pull Request
- 2. Go to the Kanban view of the project
+ 2. Go to the Scrum view of the project
  3. Open the corresponding Ticket or card
  4. Go to option "Open in a new tab"  
   ![Open new tab](https://user-images.githubusercontent.com/48739137/223733289-39d3f03f-6911-4caa-a9cd-ff0be06ec452.png)
