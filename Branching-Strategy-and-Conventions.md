@@ -1,24 +1,18 @@
 # Table of contents
-[Trunk-base strategy](#trunkstrategy)  
+[Trunk-base strategy](#trunk-base-strategy)  
 [Conventions](#conventions)  
 [ - Branches](#branches)  
 [ - Commits](#commits)  
-[ - Pull Request](#pullrequest)  
+[ - Pull Request](#pull-request)  
 
 ***
-
-<a name="trunkstrategy"/>  
 
 # Trunk-base strategy
 Trunk-Based Development is a branching strategy that emphasizes the frequent merging of code changes back to a single trunk branch (main), with minimal or short-lived feature branches. The goal is to integrate and deploy changes to production quickly. [See more](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
 
  ![trunk-base development](https://reviewpad.com/_next/image?url=%2Fposts%2Fimages%2Fwebsite-stateoftheart%402x-1.png&w=1920&q=75)  
 
-<a name="conventions"/> 
-
 # Conventions
-
-<a name="branches"/> 
 
 ## Branches
 Short-lived branches are used for specific and time-bound tasks. To ensure consistency it's important to follow a naming convention: 
@@ -35,8 +29,6 @@ Short-lived branches are used for specific and time-bound tasks. To ensure consi
 
 * Keep branch names short  
 
-<a name="commits"/>
-
 ## Commits
 Commits provide a way to track changes, understand history, and collaborate effectively. To ensure consistency and clarity it's important to follow a set of conventions :
 
@@ -50,19 +42,17 @@ Commits provide a way to track changes, understand history, and collaborate effe
 
 * Each commit should focus on a single logical change. Avoid making multiple changes in a single commit, as this can make it difficult to track changes and understand the history of the branch or project.
 
-<a name="pullrequest"/>  
-
 ## Pull Request
 
 When creating a pull request it's important to provide a clear and concise title and description that helps reviewers understand the changes you've made and why they are necessary:
 
-### Title:
+### Title
   
 * Title should be no longer than **50 characters** and should clearly describe the changes being made
 * Use **imperative verbs** to indicate what the changes do, such as "Add", "Fix", or "Update".
 * **Capitalize** the first word of the title and any proper nouns.
 
-### Description:
+### Description
 
 * Use the description to explain why the changes are necessary. Provide context about the problem being solved, the impact it has on the project, and any other relevant details.
 
