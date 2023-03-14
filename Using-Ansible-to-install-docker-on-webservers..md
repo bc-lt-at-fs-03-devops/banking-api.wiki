@@ -33,7 +33,7 @@ For our project, we created "_docker-install.yml_" which is a playbook that basi
 ## Ansible's inventory
 The inventory file contains information about the hosts you’ll manage with Ansible.
 To set up the inventory file run:
-* sudo vim /etc/ansible/hosts
+* sudo vim `/etc/ansible/hosts`
 
 write the following code to the 2 first lines of the file:
 
