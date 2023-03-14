@@ -51,4 +51,6 @@ save and exit the text editor.
 
 For this step, your Current Working Directory should be your project root and have on it your private key, so you can configure your server with this command:
 
-* sudo ansible-playbook docker-install.yml --private-key _**the name of you private key.pem**_
+* ```bash
+  sudo ansible-playbook docker-install.yml --private-key _**the name of you private key.pem**_
+  ```
